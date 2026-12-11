@@ -4,7 +4,7 @@
 
 ## Profile
 - **Name:** Harisudhan Kumar
-- **Role:** Full-Stack Web Developer & CEO at TrioInfo (https://trioinfo.in)
+- **Role:** Full-Stack Web Developer & Founder at TrioInfo (https://trioinfo.in)
 - **Location:** Kumbakonam, Tamil Nadu, India
 - **Availability:** Seeking internship opportunities and web development collaborations
 - **Website:** https://harisudhank.github.io/
@@ -24,7 +24,7 @@
 ## Featured Projects
 - **The Brill Thrill E-commerce** (https://thebrillthrill.com): Production e-commerce website with an admin panel for product management, customer comments/reviews, and Cashfree payment integration, hosted on its own domain and server.
 - **Qvesys Live** (https://qvesys.com/live): Live online meeting web application (Google Meet alternative) with an admin panel.
-- **TrioInfo — Startup Company Website** (https://trioinfo.in): Company website for TrioInfo (where Harisudhan Kumar serves as CEO), presenting the startup and its offerings.
+- **TrioInfo — Startup Company Website** (https://trioinfo.in): Company website for TrioInfo (founded by Harisudhan Kumar), presenting the startup and its offerings.
 - **Durga Tailoring House** (https://durgatailoring.kesug.com/): Tailoring website with an admin panel supporting CRUD management of dress listings.
 
 ## Education
