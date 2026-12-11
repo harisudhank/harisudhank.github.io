@@ -1,0 +1,31 @@
+# Harisudhan Kumar — Full-Stack Web Developer
+
+> Portfolio and resume of Harisudhan Kumar, a Full-Stack Web Developer and B.Sc. Computer Science student based in Kumbakonam, Tamil Nadu, India.
+
+## Profile
+- **Name:** Harisudhan Kumar
+- **Role:** Full-Stack Web Developer & CEO at TrioInfo (https://trioinfo.in)
+- **Location:** Kumbakonam, Tamil Nadu, India
+- **Availability:** Seeking internship opportunities and web development collaborations
+- **Website:** https://harisudhank.github.io/
+- **Company Website:** https://trioinfo.in
+- **Resume PDF:** https://harisudhank.github.io/assets/resume/harisudhank.pdf
+- **Email:** harisudhank01@gmail.com
+- **Phone:** +91 9629129936
+- **GitHub:** https://github.com/harisudhank
+- **LinkedIn:** https://www.linkedin.com/in/harisudhan01
+
+## Technical Skills
+- **Frontend:** HTML, CSS, JavaScript, Figma Basics
+- **Backend:** PHP, Java, Python, MySQL
+- **Deployment & Hosting:** GitHub, Git, FileZilla (FTP/SFTP), Domain & DNS Management
+- **SEO & Digital Marketing:** SEO Basics, Digital Marketing Basics
+
+## Featured Projects
+- **The Brill Thrill E-commerce** (https://thebrillthrill.com): Production e-commerce website with an admin panel for product management, customer comments/reviews, and Cashfree payment integration, hosted on its own domain and server.
+- **Qvesys Live** (https://qvesys.com/live): Live online meeting web application (Google Meet alternative) with an admin panel.
+- **TrioInfo — Startup Company Website** (https://trioinfo.in): Company website for TrioInfo (where Harisudhan Kumar serves as CEO), presenting the startup and its offerings.
+- **Durga Tailoring House** (https://durgatailoring.kesug.com/): Tailoring website with an admin panel supporting CRUD management of dress listings.
+
+## Education
+- **B.Sc Computer Science** (2023 - 2026 Expected) — Govt Arts & Science College, Kumbakonam. Focus on Core Java and Web Technologies; 90% (Final Year).
