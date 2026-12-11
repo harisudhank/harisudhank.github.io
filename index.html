@@ -239,15 +239,38 @@
           aria-hidden="true"
         ></video>
 
+        <div class="hero__tech-reel reveal" data-reveal-before-end="6" aria-hidden="true">
+          <div class="hero__tech-track">
+            <div class="hero__tech-list">
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/html5.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/css.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/javascript.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/php.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/python.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/java.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/github.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/git.svg" alt=""></span>
+            </div>
+            <div class="hero__tech-list">
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/html5.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/css.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/javascript.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/php.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/python.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/java.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/github.svg" alt=""></span>
+              <span class="hero__tech-item"><img class="hero__tech-icon" src="assets/images/tech/git.svg" alt=""></span>
+            </div>
+          </div>
+        </div>
+
         <div class="hero__content">
           <h1 class="hero__title reveal" id="hero-title" data-reveal-at="0.3">
             <span class="hero__title-word">Harisudhan</span>
             <span class="hero__title-word">Kumar</span>
           </h1>
           <p class="hero__description reveal" data-reveal-at="0.5">
-            Passionate Full Stack Developer crafting high-performance web
-            applications with modern technologies. Bridging the gap between
-            design and functionality.
+            <span class="hero__description-text">Passionate Full Stack Developer crafting high-performance web applications with modern technologies. Bridging the gap between design and functionality.</span>
           </p>
           <ul class="hero__socials reveal" data-reveal-at="0.7" aria-label="Connect with me">
             <li>
@@ -474,5 +497,27 @@
         </p>
       </div>
     </footer>
+    <button
+      class="audio-intro__toggle"
+      type="button"
+      aria-label="Play portfolio introduction"
+      aria-controls="audio-intro-overlay"
+      aria-expanded="false"
+    >
+      <svg class="audio-intro__play-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 9v6h4l5 4V5L7 9H3zm12.5 3a3.5 3.5 0 0 0-2-3.16v6.32a3.5 3.5 0 0 0 2-3.16zM13.5 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"></path>
+      </svg>
+      <svg class="audio-intro__stop-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 6h12v12H6z"></path>
+      </svg>
+    </button>
+    <div
+      class="audio-intro__overlay"
+      id="audio-intro-overlay"
+      aria-hidden="true"
+      hidden
+    >
+      <p class="audio-intro__subtitle" aria-live="polite" aria-atomic="true"></p>
+    </div>
   </body>
 </html>
